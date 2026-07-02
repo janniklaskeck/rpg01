@@ -8,3 +8,6 @@ The repository is currently code only since I do not possess the licenses to sha
 All of it is very much a WIP, pretty much all of the code is in a prototype stage, so not as clean or robust as I would like for a final product.
 
 Implementing the full ruleset is a huge job, so this project will be limited to the very basics.
+
+## Note
+I am developing this on a private home server using Perforce, updates will be sporadic in this repository.
